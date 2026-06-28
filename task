@@ -1,0 +1,94 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main()
+{
+    int choice;
+    double a, b;
+
+    cout << "===== Scientific Calculator =====\n";
+    cout << "1. Addition\n";
+    cout << "2. Subtraction\n";
+    cout << "3. Multiplication\n";
+    cout << "4. Division\n";
+    cout << "5. Square\n";
+    cout << "6. Square Root\n";
+    cout << "7. Power\n";
+    cout << "8. Sine\n";
+    cout << "9. Cosine\n";
+    cout << "10. Tangent\n";
+    cout << "Enter your choice: ";
+    cin >> choice;
+
+    switch(choice)
+    {
+        case 1:
+            cout << "Enter two numbers: ";
+            cin >> a >> b;
+            cout << "Result = " << a + b;
+            break;
+
+        case 2:
+            cout << "Enter two numbers: ";
+            cin >> a >> b;
+            cout << "Result = " << a - b;
+            break;
+
+        case 3:
+            cout << "Enter two numbers: ";
+            cin >> a >> b;
+            cout << "Result = " << a * b;
+            break;
+
+        case 4:
+            cout << "Enter two numbers: ";
+            cin >> a >> b;
+            if(b != 0)
+                cout << "Result = " << a / b;
+            else
+                cout << "Division by zero is not possible.";
+            break;
+
+        case 5:
+            cout << "Enter a number: ";
+            cin >> a;
+            cout << "Square = " << a * a;
+            break;
+
+        case 6:
+            cout << "Enter a number: ";
+            cin >> a;
+            cout << "Square Root = " << sqrt(a);
+            break;
+
+        case 7:
+            cout << "Enter base and exponent: ";
+            cin >> a >> b;
+            cout << "Result = " << pow(a, b);
+            break;
+
+        case 8:
+            cout << "Enter angle in radians: ";
+            cin >> a;
+            cout << "sin(" << a << ") = " << sin(a);
+            break;
+
+        case 9:
+            cout << "Enter angle in radians: ";
+            cin >> a;
+            cout << "cos(" << a << ") = " << cos(a);
+            break;
+
+        case 10:
+            cout << "Enter angle in radians: ";
+            cin >> a;
+            cout << "tan(" << a << ") = " << tan(a);
+            break;
+
+        default:
+            cout << "Invalid Choice!";
+    }
+
+    return 0;
+}
